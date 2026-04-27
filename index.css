@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+}
+
+.header {
+  background-color: #f55a5a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.title {
+  margin: 0;
+  padding-left: 0.3rem;
+  color: white;
+}
+
+.main-article {
+  display: flex;
+  align-items: start;
+  padding: 2rem;
+}
+
+.main-image {
+  width: 125px;
+  height: 168px;
+  border-radius: 1rem;
+}
+
+.info {
+  padding-left: 2rem;
+}
+.info > p {
+  text-align: justify;
+  margin: 0;
+}
